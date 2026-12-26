@@ -54,7 +54,7 @@ Temperature in Fahrenheit: 98.60
 ##  Learning Outcome
 Through this project, I learned how to use `if-else` conditional statements, perform type conversion, and apply mathematical formulas in C programming.
 
-## 👩‍💻 Language Used
+##  Language Used
 - C Programming
 
 ---
